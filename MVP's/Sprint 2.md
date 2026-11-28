@@ -194,6 +194,7 @@ Essa estrutura serviu como base para o desenvolvimento e refinamento das anális
 ## Anexos / Evidências
 
 As evidências da Sprint 2 incluem:
+![image alt](https://github.com/Path-Log/2Log-api/blob/672c9c6c1a7e7ccbbd77b7a80b80138690f28718/Screenshot_2026-09-24-17-48-41-960_com.android.chrome.jpg)
 
 ![image alt](https://github.com/Path-Log/2Log-api/blob/df8e691377a0361749bf3ce01e735a9229169268/IMG-20261127-WA0227.jpg)
 
