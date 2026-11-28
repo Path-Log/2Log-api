@@ -200,3 +200,5 @@ As evidências da Sprint 2 incluem:
 PACER: https://github.com/Path-Log/2Log-api/blob/d2d9268abc9a15dece67e1e50da43314b4061989/PACER%20Equipe%20-%20Pathlog-%202%C2%B0%20Sprint.xlsx
 
 ![image alt](https://github.com/Path-Log/2Log-api/blob/cefea759e249f502536e2c5b1a346d99070ea8fd/IMG-20261127-WA0228.jpg)
+
+relatório: https://github.com/Path-Log/2Log-api/blob/main/Documentos/Relat%C3%B3rio%20Equipe%20Pathlog%20-%20Sprint%202.docx
