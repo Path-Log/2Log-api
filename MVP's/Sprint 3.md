@@ -207,4 +207,4 @@ PACER:https://github.com/Path-Log/2Log-api/blob/7bb91fc80d5cfe8ac7eda960a68d9795
 
 relatório:https://github.com/Path-Log/2Log-api/blob/main/Documentos/Relatorio_Pathlog_atualizado%20(1).docx
 
-vídeo da entrega final:
+vídeo da entrega final:https://youtu.be/TEXnQfBoJO8?is=XY2wyQaP73-U0HaY
