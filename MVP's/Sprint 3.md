@@ -203,7 +203,7 @@ A Sprint 3 deve entregar uma versão funcional do dashboard, com os principais i
 
 ![image alt](
 
-PACER:
+PACER:https://github.com/Path-Log/2Log-api/blob/7bb91fc80d5cfe8ac7eda960a68d97958586a49b/PACER%20Equipe%20-%20Pathlog-%203%C2%B0%20Sprint.xlsx
 
 relatório:https://github.com/Path-Log/2Log-api/blob/main/Documentos/Relatorio_Pathlog_atualizado%20(1).docx
 
