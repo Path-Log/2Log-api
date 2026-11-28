@@ -205,3 +205,5 @@ As evidências da Sprint 1 incluem:
 relatório: https://github.com/Path-Log/2Log-api/blob/main/Documentos/Relat%C3%B3rio%20Equipe%20Pathlog%20-%20Sprint%201.docx
 
 5w2h: https://github.com/Path-Log/2Log-api/blob/main/Documentos/PATHLOG_5W2H_Controle_Atividades.xlsx
+
+vídeo do entendimento do problema: https://youtu.be/ApyN3EgtfOQ?is=4Z0REcchJe_HMhEA
