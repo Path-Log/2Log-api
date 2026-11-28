@@ -198,7 +198,7 @@ Ao final da Sprint 1, as principais bases utilizadas pelo projeto deveriam estar
 
 As evidências da Sprint 1 incluem:
 
-- Arquivos de dados utilizados;
+- ![image alt](https://github.com/Path-Log/2Log-api/blob/7acbfaf8cf0239b06f5bc6332e2a2393317146fe/Screenshot_2026-11-27-21-53-14-476_com.android.chrome.jpg)
 - Scripts de tratamento desenvolvidos em Python;
 - Relatórios de auditoria;
 - Bases tratadas;
