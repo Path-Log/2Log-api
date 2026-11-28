@@ -201,3 +201,5 @@ As evidências da Sprint 1 incluem:
 - ![image alt](https://github.com/Path-Log/2Log-api/blob/7acbfaf8cf0239b06f5bc6332e2a2393317146fe/Screenshot_2026-11-27-21-53-14-476_com.android.chrome.jpg)
 - ![image alt](https://github.com/Path-Log/2Log-api/blob/828088d8ec62e4dc2c6ff57c07e45b65e3283ad9/IMG-20261127-WA0226.jpg)
 - ![image alt](https://github.com/Path-Log/2Log-api/blob/d58335841aa70463a3e2a8c1e13b0dafc4c05d9b/IMG-20261127-WA0229.jpg)
+
+relatório: https://github.com/Path-Log/2Log-api/blob/main/Documentos/Relat%C3%B3rio%20Equipe%20Pathlog%20-%20Sprint%201.docx
