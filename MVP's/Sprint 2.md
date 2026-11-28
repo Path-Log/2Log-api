@@ -195,11 +195,4 @@ Essa estrutura serviu como base para o desenvolvimento e refinamento das anális
 
 As evidências da Sprint 2 incluem:
 
-- Modelo de dados do Power BI;
-- Relacionamentos entre as tabelas;
-- Medidas DAX desenvolvidas;
-- Capturas das páginas do dashboard;
-- Indicadores e gráficos criados;
-- Filtros e segmentadores;
-- Registros de validação dos indicadores;
-- Bases utilizadas no Power BI.
+![image alt](https://github.com/Path-Log/2Log-api/blob/df8e691377a0361749bf3ce01e735a9229169268/IMG-20261127-WA0227.jpg)
