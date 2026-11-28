@@ -203,3 +203,5 @@ As evidências da Sprint 1 incluem:
 - ![image alt](https://github.com/Path-Log/2Log-api/blob/d58335841aa70463a3e2a8c1e13b0dafc4c05d9b/IMG-20261127-WA0229.jpg)
 
 relatório: https://github.com/Path-Log/2Log-api/blob/main/Documentos/Relat%C3%B3rio%20Equipe%20Pathlog%20-%20Sprint%201.docx
+
+5w2h: https://github.com/Path-Log/2Log-api/blob/main/Documentos/PATHLOG_5W2H_Controle_Atividades.xlsx
