@@ -205,6 +205,6 @@ A Sprint 3 deve entregar uma versão funcional do dashboard, com os principais i
 
 PACER:
 
-relatório:
+relatório:https://github.com/Path-Log/2Log-api/blob/main/Documentos/Relatorio_Pathlog_atualizado%20(1).docx
 
 vídeo da entrega final:
