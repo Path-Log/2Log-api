@@ -199,4 +199,12 @@ A Sprint 3 deve entregar uma versão funcional do dashboard, com os principais i
 
 ## Anexos / Evidências
 
-As evidências da Sprint 3 incluem registros do desenvolvimento, validação e utilização do dashboard, além dos arquivos e materiais produzidos durante o projeto.
+![image alt](https://github.com/Path-Log/2Log-api/blob/fc2d2cdec8e74a0892f154a44d801d7e5bfcaa8a/IMG-20261127-WA0192.jpg)
+
+![image alt](
+
+PACER:
+
+relatório:
+
+vídeo da entrega final:
