@@ -140,8 +140,8 @@ Os arquivos originais foram preservados e os tratamentos realizados em bases der
 |---|---|---|---|---|
 | Sprint 01 | 30/09/2026 | Concluída | Levantamento, tratamento, padronização e organização dos dados | [Acessar Sprint 01](https://github.com/Path-Log/2Log-api/blob/main/MVP's/Sprint%201.md) |
 | Sprint 02 | 28/10/2026 | Concluída | Integração das bases e desenvolvimento das análises no Power BI | [Acessar Sprint 02](https://github.com/Path-Log/2Log-api/blob/main/MVP's/Sprint%202.md) |
-| Sprint 03 | 27/11/2026 | Concluída | Refinamento do BI, mapas, indicadores, filtros e validações | [Acessar Sprint 03](COLOCAR_LINK_AQUI) |
-| Feira de Soluções | 03/12/2026 | A fazer | Apresentação do projeto | [Acessar apresentação](COLOCAR_LINK_AQUI) |
+| Sprint 03 | 27/11/2026 | Concluída | Refinamento do BI, mapas, indicadores, filtros e validações | [Acessar Sprint 03](https://github.com/Path-Log/2Log-api/blob/main/MVP's/Sprint%203.md) |
+| Feira de Soluções | 03/12/2026 | A fazer | Apresentação do projeto | [Acessar apresentação](https://pin.it/2oTtaE7nn) |
 
 ## Principais Resultados
 
