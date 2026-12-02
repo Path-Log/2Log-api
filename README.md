@@ -134,14 +134,14 @@ Os arquivos originais foram preservados e os tratamentos realizados em bases der
 | 19 | Média | Como usuário, quero uma interface organizada e intuitiva para facilitar a interpretação dos indicadores. | 5 | 3 |
 | 20 | Alta | Como responsável pelo projeto, quero documentar os tratamentos, análises e estrutura do projeto para facilitar sua compreensão e manutenção. | 5 | 3 |
 
-## Registro das Sprints
+ ## Registro das Sprints
 
-| Sprint | Previsão | Status | Principais atividades |
-|---|---|---|---|
-| Sprint 01 | 30/09/2026 | Concluída | Levantamento, tratamento, padronização e organização dos dados |
-| Sprint 02 | 28/10/2026 | Concluída | Integração das bases e desenvolvimento das análises no Power BI |
-| Sprint 03 | 27/11/2026 | Concluída | Refinamento do BI, mapas, indicadores, filtros e validações |
-| Feira de Soluções | 03/12/2026 | A fazer | Apresentação do projeto |
+| Sprint | Previsão | Status | Principais atividades | Link |
+|---|---|---|---|---|
+| Sprint 01 | 30/09/2026 | Concluída | Levantamento, tratamento, padronização e organização dos dados | [Acessar Sprint 01](COLOCAR_LINK_AQUI) |
+| Sprint 02 | 28/10/2026 | Concluída | Integração das bases e desenvolvimento das análises no Power BI | [Acessar Sprint 02](COLOCAR_LINK_AQUI) |
+| Sprint 03 | 27/11/2026 | Concluída | Refinamento do BI, mapas, indicadores, filtros e validações | [Acessar Sprint 03](COLOCAR_LINK_AQUI) |
+| Feira de Soluções | 03/12/2026 | A fazer | Apresentação do projeto | [Acessar apresentação](COLOCAR_LINK_AQUI) |
 
 ## Principais Resultados
 
